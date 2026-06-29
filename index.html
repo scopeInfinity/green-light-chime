@@ -252,7 +252,7 @@ function render(result, box){
   flood.classList.toggle('on', st!=='none');
 
   if(autoMode){
-    subEl.textContent = cocoModel ? 'Auto-detecting the most likely light. Re-check it's yours.' : 'Loading detector…';
+    subEl.textContent = cocoModel ? "Auto-detecting the most likely light. Re-check it's yours." : 'Loading detector…';
   } else if(target){
     subEl.textContent = st==='green' ? 'Green — look up and confirm before moving.' :
                         st==='none'  ? 'Locked. Waiting for the lamp to light up.' : 'Watching your light…';
