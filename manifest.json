@@ -1,0 +1,19 @@
+{
+  "name": "Green Light Chime",
+  "short_name": "GreenChime",
+  "description": "Experimental driver-assist: chimes when your traffic light turns green. NOT a safety device — always watch the road yourself.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#21E065",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
